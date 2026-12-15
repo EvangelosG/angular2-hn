@@ -3,9 +3,10 @@ import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import { BrowserRouter } from 'react-router-dom';
 
+// Global theme styles load before component styles, as in Angular, so component rules win ties.
+import './styles/global.scss';
 import App from './App';
 import { SettingsProvider } from './settings/SettingsContext';
-import './styles/global.scss';
 
 const queryClient = new QueryClient({
   defaultOptions: {

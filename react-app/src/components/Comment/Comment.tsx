@@ -23,7 +23,7 @@ export default function Comment({ comment }: { comment: CommentModel }) {
       <div className={collapsed ? 'meta meta-collapse' : 'meta'}>
         <span className="collapse" role="button" onClick={() => setCollapsed((value) => !value)}>
           [{collapsed ? '+' : '-'}]
-        </span>{' '}
+        </span>
         <Link to={`/user/${comment.user}`}>{comment.user}</Link>
         <span className="time">{comment.time_ago}</span>
       </div>

@@ -23,8 +23,8 @@ export default function SettingsPopup() {
           <div className="control-section">
             <h2>Links</h2>
             <label>
-              <input type="checkbox" checked={settings.openLinkInNewTab} onChange={toggleOpenLinksInNewTab} />
-              Open links in a new tab
+              <input type="checkbox" checked={settings.openLinkInNewTab} onChange={toggleOpenLinksInNewTab} /> Open links in
+              a new tab
             </label>
           </div>
           <div className="theme-controls">
@@ -39,7 +39,7 @@ export default function SettingsPopup() {
                       value={option.value}
                       checked={settings.theme === option.value}
                       onChange={() => setTheme(option.value)}
-                    />
+                    />{' '}
                     {option.label}
                   </label>
                 </div>
