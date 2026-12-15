@@ -14,7 +14,7 @@
 
 <p align="center">
   <a href="/CONTRIBUTING.md"><img alt="PRs Welcome" src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg"></a>
-  <a href="https://travis-ci.org/housseindjirdeh/angular2-hn"><img alt="Build Status" src="https://travis-ci.org/housseindjirdeh/angular2-hn.svg?branch=master"></a>
+  <a href="https://github.com/EvangelosG/angular2-hn/actions/workflows/react-app.yml"><img alt="Build Status" src="https://github.com/EvangelosG/angular2-hn/actions/workflows/react-app.yml/badge.svg"></a>
 </p>
 
 ---
@@ -72,6 +72,10 @@ More to come!
 Feel free to send me feedback on [twitter](https://twitter.com/hdjirdeh) or [file an issue](https://github.com/hdjirdeh/angular2-hn/issues/new)! Feature requests are always welcome.
 
 ## Build process
+
+The app has been migrated to React (Vite + TypeScript) in [`react-app/`](react-app/README.md); that is what CI builds and Firebase hosts. The Angular source below is kept for reference.
+
+### Angular (legacy)
 
 Note: This project has been ejected (with AOT + production settings) in order to customize Webpack configurations.
 
